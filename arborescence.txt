@@ -1,0 +1,9 @@
+cyber-reflex/
+├── database.sql      # Script SQL à importer une seule fois dans phpMyAdmin
+├── db.php            # Configuration et connexion PDO à MySQL
+├── auth.php          # Page d'inscription et de connexion (formulaire + sessions)
+├── logout.php        # Script de déconnexion (détruit la session)
+├── index.php         # Page principale : grille de jeu + tableau des scores
+├── save_score.php    # Endpoint PHP appelé en arrière-plan par JS pour enregistrer le score
+├── game.js           # Toute la logique du jeu en JavaScript natif
+└── styles.css        # Mise en forme sobre et responsive des pages
